@@ -1,0 +1,171 @@
+track_name,artist_name,tempo,energy,danceability,valence,loudness,speechiness,popularity
+Shape of You,Ed Sheeran,96.0,0.641,0.748,0.931,-3.183,0.0802,95
+Blinding Lights,The Weeknd,171.0,0.730,0.514,0.334,-5.934,0.0598,92
+Dance Monkey,Tones and I,98.0,0.825,0.820,0.820,-5.387,0.0993,90
+Rockstar,Post Malone,159.9,0.522,0.625,0.112,-6.089,0.0802,89
+One Dance,Drake,104.0,0.587,0.786,0.421,-6.732,0.0432,88
+Closer,The Chainsmokers,95.0,0.779,0.695,0.534,-4.895,0.0352,87
+Sunflower,Post Malone,93.0,0.478,0.757,0.590,-7.134,0.0548,92
+Old Town Road,Lil Nas X,136.0,0.652,0.816,0.591,-6.447,0.1510,88
+Bad Guy,Billie Eilish,135.0,0.361,0.700,0.563,-14.251,0.0653,86
+Señorita,Shawn Mendes,117.0,0.557,0.762,0.755,-4.949,0.0568,88
+Watermelon Sugar,Harry Styles,95.0,0.816,0.548,0.557,-4.209,0.0433,90
+Levitating,Dua Lipa,103.0,0.785,0.785,0.916,-3.787,0.0572,88
+Stay,The Kid Laroi,170.0,0.759,0.553,0.365,-5.484,0.0596,87
+Peaches,Justin Bieber,90.0,0.696,0.677,0.536,-6.203,0.0863,88
+INDUSTRY BABY,Lil Nas X,150.0,0.704,0.736,0.477,-5.523,0.2140,87
+Kiss Me More,Doja Cat,112.0,0.647,0.791,0.683,-7.099,0.0591,86
+Drivers License,Olivia Rodrigo,73.0,0.434,0.598,0.163,-8.763,0.0467,90
+Good 4 U,Olivia Rodrigo,166.0,0.676,0.563,0.683,-5.073,0.2400,88
+Montero,Lil Nas X,179.0,0.706,0.797,0.611,-4.897,0.0584,87
+Save Your Tears,The Weeknd,118.0,0.817,0.641,0.680,-5.861,0.0319,90
+Positions,Ariana Grande,144.0,0.501,0.737,0.540,-7.944,0.0327,87
+34+35,Ariana Grande,93.0,0.715,0.706,0.659,-5.337,0.0522,86
+Therefore I Am,Billie Eilish,135.0,0.414,0.775,0.388,-12.453,0.0703,86
+Mood,24kGoldn,91.0,0.712,0.718,0.490,-5.959,0.0617,88
+Dynamite,BTS,114.0,0.765,0.747,0.737,-5.066,0.0946,88
+Butter,BTS,110.0,0.830,0.752,0.655,-4.800,0.0698,92
+Permission to Dance,BTS,124.0,0.762,0.828,0.738,-4.701,0.0428,87
+My Universe,Coldplay,146.0,0.661,0.680,0.701,-5.601,0.0382,87
+Easy On Me,Adele,76.0,0.259,0.604,0.130,-9.456,0.0296,92
+Happier Than Ever,Billie Eilish,80.0,0.441,0.467,0.226,-9.436,0.0505,87
+Shivers,Ed Sheeran,141.0,0.806,0.755,0.940,-4.040,0.0436,87
+Bad Habits,Ed Sheeran,126.0,0.897,0.808,0.591,-3.537,0.0578,90
+Overpass Graffiti,Ed Sheeran,90.0,0.544,0.680,0.521,-7.143,0.0357,82
+Visiting Hours,Ed Sheeran,102.0,0.388,0.510,0.148,-9.856,0.0363,80
+Antisocial,Ed Sheeran,91.0,0.717,0.724,0.640,-5.189,0.0641,78
+Afterglow,Ed Sheeran,78.0,0.365,0.567,0.272,-11.261,0.0325,76
+Higher,Ed Sheeran,110.0,0.635,0.562,0.452,-8.346,0.0442,74
+Tides,Ed Sheeran,86.0,0.512,0.598,0.330,-10.122,0.0390,72
+Sandman,Ed Sheeran,98.0,0.490,0.576,0.310,-9.234,0.0352,71
+Stop the Rain,Ed Sheeran,104.0,0.450,0.540,0.290,-10.456,0.0380,69
+Circles,Post Malone,120.0,0.762,0.695,0.553,-6.147,0.0398,85
+Wow,Post Malone,90.0,0.595,0.710,0.300,-7.201,0.2110,80
+Congratulations,Post Malone,120.0,0.471,0.687,0.402,-7.545,0.1490,82
+White Iverson,Post Malone,73.0,0.564,0.724,0.481,-7.842,0.3690,72
+Hollywood's Bleeding,Post Malone,88.0,0.445,0.593,0.335,-8.234,0.0582,78
+I Fall Apart,Post Malone,150.0,0.543,0.492,0.358,-7.956,0.0542,76
+Candy Paint,Post Malone,142.0,0.741,0.763,0.555,-5.827,0.0924,74
+Better Now,Post Malone,93.0,0.623,0.740,0.386,-7.134,0.0558,85
+Stay Ft. Drake,Justin Bieber,167.0,0.574,0.611,0.458,-9.134,0.0684,84
+Anyone,Justin Bieber,103.0,0.450,0.554,0.225,-9.334,0.0274,80
+Holy,Justin Bieber,111.0,0.437,0.612,0.284,-8.734,0.0329,82
+Lonely,Justin Bieber,90.0,0.433,0.553,0.232,-10.345,0.0476,81
+Love Yourself,Justin Bieber,103.0,0.458,0.754,0.680,-10.723,0.0593,88
+What Do You Mean,Justin Bieber,128.0,0.702,0.700,0.647,-6.012,0.0490,82
+Sorry,Justin Bieber,100.0,0.759,0.778,0.697,-5.701,0.0452,88
+As Long As You Love Me,Justin Bieber,130.0,0.687,0.704,0.625,-6.523,0.0511,76
+Company,Justin Bieber,125.0,0.699,0.723,0.570,-7.112,0.0422,74
+Intentions,Justin Bieber,116.0,0.663,0.793,0.549,-7.323,0.0534,79
+Yummy,Justin Bieber,105.0,0.742,0.760,0.601,-6.701,0.0478,77
+Memories,Maroon 5,91.0,0.517,0.802,0.493,-9.453,0.0286,84
+Moves Like Jagger,Maroon 5,128.0,0.847,0.852,0.853,-3.698,0.0469,84
+Sugar,Maroon 5,122.0,0.845,0.711,0.855,-3.860,0.0440,83
+Animals,Maroon 5,128.0,0.855,0.598,0.479,-3.891,0.0583,78
+Maps,Maroon 5,118.0,0.749,0.700,0.490,-5.734,0.0419,75
+Girls Like You,Maroon 5,124.0,0.656,0.748,0.750,-7.012,0.0523,86
+Wait,Maroon 5,118.0,0.698,0.752,0.672,-6.723,0.0476,74
+Lost Stars,Maroon 5,80.0,0.412,0.569,0.273,-10.234,0.0290,72
+This Love,Maroon 5,73.0,0.489,0.679,0.531,-8.456,0.0342,68
+Sunday Morning,Maroon 5,90.0,0.472,0.760,0.756,-8.901,0.0322,73
+Shallow,Lady Gaga,96.0,0.493,0.590,0.274,-6.872,0.0274,91
+Poker Face,Lady Gaga,120.0,0.879,0.844,0.489,-3.578,0.0416,82
+Bad Romance,Lady Gaga,119.0,0.765,0.734,0.376,-4.012,0.0567,84
+Just Dance,Lady Gaga,119.0,0.919,0.828,0.698,-3.289,0.0482,78
+Paparazzi,Lady Gaga,122.0,0.856,0.823,0.512,-3.901,0.0523,72
+The Edge of Glory,Lady Gaga,130.0,0.867,0.736,0.544,-3.456,0.0478,74
+Applause,Lady Gaga,140.0,0.789,0.798,0.417,-4.123,0.1020,72
+Million Reasons,Lady Gaga,92.0,0.469,0.598,0.285,-9.678,0.0312,70
+Always Remember Us This Way,Lady Gaga,79.0,0.297,0.489,0.133,-10.234,0.0278,75
+I'll Never Love Again,Lady Gaga,85.0,0.265,0.412,0.098,-12.456,0.0241,68
+Despacito,Luis Fonsi,89.0,0.805,0.694,0.813,-4.328,0.0455,91
+Con Calma,Daddy Yankee,100.0,0.873,0.787,0.868,-3.456,0.0641,82
+Gasolina,Daddy Yankee,100.0,0.848,0.832,0.857,-3.789,0.0572,80
+MIA,Bad Bunny,96.0,0.710,0.814,0.558,-4.567,0.1870,84
+Dakiti,Bad Bunny,100.0,0.710,0.847,0.594,-4.984,0.0753,88
+Hawái,Maluma,179.0,0.656,0.861,0.694,-3.978,0.1140,85
+Tusa,KAROL G,130.0,0.866,0.831,0.826,-3.456,0.0896,84
+Telepatia,Kali Uchis,115.0,0.620,0.745,0.746,-6.234,0.0374,82
+Qué Más Pues,J Balvin,104.0,0.746,0.850,0.667,-4.789,0.0923,80
+Mi Gente,J Balvin,104.0,0.766,0.852,0.692,-4.523,0.0814,84
+Lean On,Major Lazer,98.0,0.684,0.682,0.738,-6.301,0.0462,84
+Cold Water,Major Lazer,100.0,0.629,0.671,0.561,-7.012,0.0389,78
+Run the World,Beyonce,130.0,0.839,0.822,0.725,-4.234,0.1430,78
+Crazy in Love,Beyonce,100.0,0.783,0.783,0.766,-4.789,0.0534,84
+Halo,Beyonce,84.0,0.477,0.656,0.401,-8.123,0.0312,82
+Formation,Beyonce,154.0,0.705,0.793,0.404,-5.678,0.1340,80
+Partition,Beyonce,113.0,0.618,0.621,0.374,-7.456,0.2020,72
+Lemonade,Beyonce,185.0,0.696,0.716,0.528,-5.234,0.0683,75
+Love On Top,Beyonce,193.0,0.807,0.799,0.939,-3.789,0.0534,78
+Blow,Beyonce,131.0,0.858,0.826,0.762,-3.567,0.0596,70
+7/11,Beyonce,162.0,0.801,0.885,0.656,-4.123,0.2250,74
+Hold Up,Beyonce,97.0,0.556,0.774,0.750,-7.890,0.0362,76
+Uptown Funk,Bruno Mars,115.0,0.853,0.849,0.908,-4.071,0.1310,90
+That's What I Like,Bruno Mars,121.0,0.756,0.763,0.785,-5.101,0.0469,86
+Locked Out of Heaven,Bruno Mars,144.0,0.914,0.721,0.666,-3.456,0.0459,84
+Just The Way You Are,Bruno Mars,109.0,0.651,0.695,0.762,-7.567,0.0387,82
+Grenade,Bruno Mars,108.0,0.681,0.579,0.428,-7.234,0.0463,80
+When I Was Your Man,Bruno Mars,65.0,0.298,0.555,0.216,-12.234,0.0302,82
+Versace on the Floor,Bruno Mars,73.0,0.366,0.619,0.451,-9.567,0.0328,76
+24K Magic,Bruno Mars,107.0,0.788,0.840,0.777,-4.789,0.0619,84
+Finesse,Bruno Mars,107.0,0.802,0.883,0.858,-4.123,0.1150,82
+Treasure,Bruno Mars,113.0,0.751,0.780,0.816,-6.234,0.0523,78
+Thriller,Michael Jackson,138.0,0.773,0.740,0.509,-5.234,0.0523,85
+Billie Jean,Michael Jackson,117.0,0.790,0.829,0.668,-4.789,0.0453,89
+Beat It,Michael Jackson,138.0,0.897,0.613,0.501,-3.678,0.0540,82
+Man in the Mirror,Michael Jackson,100.0,0.503,0.646,0.470,-8.901,0.0303,80
+Don't Stop 'Til You Get Enough,Michael Jackson,114.0,0.820,0.862,0.840,-4.234,0.0534,78
+Black or White,Michael Jackson,115.0,0.724,0.717,0.740,-5.456,0.0590,76
+PYT,Michael Jackson,117.0,0.769,0.835,0.740,-4.789,0.0680,74
+Rock With You,Michael Jackson,106.0,0.784,0.756,0.870,-4.234,0.0356,78
+Earth Song,Michael Jackson,74.0,0.439,0.432,0.094,-9.678,0.0298,70
+Remember the Time,Michael Jackson,103.0,0.758,0.818,0.690,-5.678,0.0623,75
+Lose Yourself,Eminem,171.0,0.637,0.533,0.262,-5.490,0.3830,86
+Without Me,Eminem,196.0,0.709,0.574,0.409,-3.789,0.3690,82
+The Real Slim Shady,Eminem,93.0,0.703,0.718,0.451,-4.567,0.3970,80
+Rap God,Eminem,148.0,0.543,0.694,0.365,-6.234,0.3630,78
+Not Afraid,Eminem,82.0,0.641,0.690,0.369,-6.789,0.1760,76
+Stan,Eminem,75.0,0.427,0.626,0.197,-9.234,0.1720,80
+When I'm Gone,Eminem,96.0,0.621,0.607,0.456,-7.678,0.2920,72
+Beautiful,Eminem,136.0,0.369,0.498,0.198,-10.234,0.1580,68
+Venom,Eminem,142.0,0.726,0.679,0.320,-5.678,0.1390,76
+Godzilla,Eminem,166.0,0.700,0.661,0.265,-5.234,0.3850,80
+God's Plan,Drake,77.0,0.449,0.754,0.357,-9.013,0.1000,92
+In My Feelings,Drake,91.0,0.519,0.826,0.386,-7.234,0.1790,87
+Hotline Bling,Drake,135.0,0.447,0.639,0.249,-10.456,0.0521,88
+Take Care,Drake,81.0,0.448,0.655,0.363,-9.789,0.1440,84
+Forever,Drake,144.0,0.698,0.687,0.343,-6.234,0.2030,82
+Nonstop,Drake,130.0,0.596,0.713,0.323,-8.567,0.2010,84
+Nice for What,Drake,90.0,0.646,0.793,0.578,-6.789,0.1210,86
+Toosie Slide,Drake,100.0,0.597,0.811,0.435,-7.234,0.1680,85
+Life Is Good,Drake,150.0,0.616,0.761,0.369,-7.678,0.2260,83
+Laugh Now Cry Later,Drake,142.0,0.601,0.802,0.347,-7.456,0.2320,82
+Blueberry Faygo,Lil Mosey,148.0,0.611,0.762,0.312,-8.012,0.1450,79
+Rockstar,DaBaby,134.0,0.665,0.753,0.276,-7.678,0.2750,82
+POPSTAR,DJ Khaled,86.0,0.547,0.783,0.428,-8.456,0.1620,80
+Whats Poppin,Jack Harlow,83.0,0.701,0.839,0.542,-7.012,0.3480,82
+Life is Good,Future,150.0,0.616,0.761,0.369,-7.678,0.2260,80
+Positions (FLOP),Unknown Artist,60.0,0.150,0.200,0.100,-18.234,0.0100,10
+Lost in Space,Indie Band,75.0,0.200,0.250,0.150,-16.567,0.0200,15
+Forgotten Song,Nobody,55.0,0.100,0.180,0.090,-20.123,0.0150,8
+Amateur Hour,Local Band,65.0,0.180,0.220,0.110,-17.890,0.0180,12
+Empty Room,Sad Artist,70.0,0.160,0.190,0.080,-19.456,0.0120,10
+Midnight Cry,Unknown,80.0,0.220,0.240,0.200,-15.234,0.0250,18
+Fading Away,No Name,72.0,0.170,0.210,0.130,-18.567,0.0160,14
+Silent Room,Nobody,68.0,0.140,0.195,0.095,-19.789,0.0140,9
+Low Energy,Test Artist,58.0,0.120,0.175,0.085,-20.567,0.0130,7
+Dull Beat,Unknown,63.0,0.160,0.200,0.105,-18.234,0.0175,11
+Highway to Nowhere,Average Joe,85.0,0.350,0.420,0.280,-12.456,0.0280,32
+Coffee Shop Songs,Local Artist,90.0,0.380,0.460,0.310,-11.789,0.0310,35
+Background Music,Ambient Artist,78.0,0.280,0.380,0.260,-13.567,0.0220,28
+Elevator Jazz,Jazz Band,88.0,0.360,0.430,0.350,-12.123,0.0290,30
+Mediocre Melody,Mid Artist,92.0,0.390,0.470,0.320,-11.456,0.0320,38
+Almost There,Rising Star,95.0,0.420,0.510,0.340,-10.789,0.0350,42
+Getting Better,New Artist,100.0,0.450,0.540,0.370,-10.234,0.0380,46
+Finding My Way,Emerging,105.0,0.480,0.570,0.400,-9.789,0.0410,50
+Almost Popular,On The Rise,110.0,0.510,0.600,0.430,-9.345,0.0440,54
+Breaking Through,Rising,115.0,0.540,0.630,0.460,-8.901,0.0470,58
+On The Verge,Near Famous,120.0,0.570,0.660,0.490,-8.456,0.0500,62
+Almost Hit,Close Call,125.0,0.600,0.690,0.520,-8.012,0.0530,66
+Borderline,Threshold Artist,130.0,0.615,0.695,0.535,-7.789,0.0545,68
+Just Made It,Lucky Artist,135.0,0.625,0.700,0.545,-7.678,0.0555,70

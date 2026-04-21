@@ -1,0 +1,218 @@
+{
+  "info": {
+    "_postman_id": "beatbet-collection-v1",
+    "name": "BeatBet - Music Hit Prediction API",
+    "description": "Complete Postman collection for testing the BeatBet ML prediction API.\n\nWorkflow:\n1. Run POST /api/train to train the model\n2. Run POST /api/predict with song features\n3. Check GET /api/health for status",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "health"]
+        },
+        "description": "Check if the API is up and the ML model is loaded."
+      },
+      "response": []
+    },
+    {
+      "name": "Train Model",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/api/train",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "train"]
+        },
+        "description": "Trains the Linear Regression model on the Spotify CSV dataset.\nMust be called before predictions can be made.\nReturns model accuracy metrics (correlation coefficient, MAE, RMSE)."
+      },
+      "response": [
+        {
+          "name": "Successful Training",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"status\": \"Model trained and saved successfully\",\n  \"instancesLoaded\": 180,\n  \"correlationCoefficient\": 0.8472,\n  \"meanAbsoluteError\": 8.2341,\n  \"rootMeanSquaredError\": 10.4521,\n  \"modelSavedAt\": \"models/model.model\",\n  \"trainingTimeMs\": 1250\n}"
+        }
+      ]
+    },
+    {
+      "name": "Predict - Clear HIT (Ed Sheeran style)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tempo\": 120,\n  \"energy\": 0.8,\n  \"danceability\": 0.75,\n  \"valence\": 0.9\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/predict",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "predict"]
+        },
+        "description": "Predict for a high-energy, danceable song with high valence.\nExpected result: HIT with high probability."
+      },
+      "response": [
+        {
+          "name": "HIT Prediction",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"hitProbability\": 0.73,\n  \"prediction\": \"HIT\",\n  \"rawScore\": 73.0,\n  \"confidence\": \"HIGH\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Predict - Clear FLOP (Low energy song)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tempo\": 60,\n  \"energy\": 0.1,\n  \"danceability\": 0.2,\n  \"valence\": 0.1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/predict",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "predict"]
+        },
+        "description": "Predict for a low-energy, low-danceability song.\nExpected result: FLOP."
+      },
+      "response": [
+        {
+          "name": "FLOP Prediction",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"hitProbability\": 0.18,\n  \"prediction\": \"FLOP\",\n  \"rawScore\": 18.0,\n  \"confidence\": \"HIGH\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Predict - Borderline case",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tempo\": 95,\n  \"energy\": 0.55,\n  \"danceability\": 0.60,\n  \"valence\": 0.50\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/predict",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "predict"]
+        },
+        "description": "Borderline song with moderate features.\nExpected result: LOW confidence prediction."
+      },
+      "response": []
+    },
+    {
+      "name": "Predict - Validation Error (invalid energy)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tempo\": 120,\n  \"energy\": 1.5,\n  \"danceability\": 0.75,\n  \"valence\": 0.9\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/predict",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "predict"]
+        },
+        "description": "Test input validation — energy > 1.0 should return 400 Bad Request."
+      },
+      "response": [
+        {
+          "name": "Validation Error",
+          "status": "Bad Request",
+          "code": 400,
+          "body": "{\n  \"timestamp\": \"2024-01-15T10:30:00\",\n  \"status\": 400,\n  \"error\": \"Validation failed\",\n  \"message\": \"{energy=Energy must be between 0.0 and 1.0}\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Swagger UI",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/swagger-ui.html",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["swagger-ui.html"]
+        },
+        "description": "Open Swagger UI for interactive API documentation."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}
